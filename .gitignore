@@ -1,0 +1,37 @@
+# =============================================================================
+# QR & Barcode Studio
+# .gitignore
+# Developed by 7Sindhu Team
+# =============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Output files
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# Editors
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+
+# Logs
+*.log
+/tmp/
